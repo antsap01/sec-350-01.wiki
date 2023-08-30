@@ -52,3 +52,30 @@ To start this run the command _set protocols static route 0.0.0.0/0 next-hop 10.
 Next run _set system name-server 10.0.17.2 _(this sets up the dns server) 
 
 Commit and save after running these two commands. Then exit afterwards
+
+**Configure fw01 for NAT and DNS Forwarding. **
+
+Go back to fw01 and run these commands (run configure before and commit and save after)
+
+_Set nat source rule 10 description “NAT FROM DMZ to WAN” _
+_Set nat source rule 10 outbound-interface eth0_
+_Set nat source rule 10 source address 172.16.50.0/29_
+_Set nat source rule 10 translation address masquerade_
+
+
+Once you commit and save these configuration changes run the command_ show nat source rule 10_ and then this should pop up:
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/7009502a-447a-4bbc-949a-afe805541117)
+
+
+Setting up the firewall for DNS forwarding: 
+
+To do this run the following commands in fw01 (note: run configure before and commit and save after)
+
+_Set service dns forwarding listen-address 172.16.50.2_
+
+_Set service dns forwarding allow-from 172.16.50.0/29_
+
+_Set service dns forwarding system _
+
+
