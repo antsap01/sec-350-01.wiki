@@ -5,7 +5,7 @@ First go inside the file rsyslog.conf file located in the etc directory and comm
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/e2dd9e8f-5075-461d-91a4-66e3aa1d0397)
 
 
-After this restart rsyslog by running the following command: __sudo systemctl restart rsyslog __
+After this restart rsyslog by running the following command: _sudo systemctl restart rsyslog _
 
 
 Once this is done you can test it by running the command _logger -t test whattimeisit_ then run _sudo cat /var/log/syslog | grep whattimeisit_ and this will pop up 
