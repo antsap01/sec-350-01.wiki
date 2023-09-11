@@ -1,4 +1,4 @@
-**Configure wks01** (host name and IP address) 
+## **Configure wks01** **(host name and IP address) **
 
 Changing the host name of wks01
 
@@ -22,7 +22,8 @@ Once this is done double click on the interface and click on properties then dou
 
 you should have internet connection now 
 
-**Creating a new user on windows**
+ ## **Creating a new user on windows**
+
 
 To do this go into the search bar and type _lusrmgr.msc_ 
 
