@@ -1,6 +1,6 @@
 Fw01 setup: 
 
-**Setting up hostname:**
+## **Setting up hostname:**
 
 To do this we need to run the following commands in this order
 
