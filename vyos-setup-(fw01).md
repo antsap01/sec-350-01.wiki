@@ -52,7 +52,7 @@ _Commit_
 
 _Save_
 
-_Exit _
+_Exit_
 
 To check if this worked run the _show interfaces_ command. Output should look like this: 
 
