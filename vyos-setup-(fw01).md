@@ -1,6 +1,6 @@
 Fw01 setup: 
 
-**Setting up hostname: **
+**Setting up hostname:**
 
 To do this we need to run the following commands in this order
 
@@ -40,7 +40,7 @@ Do the same for DMZ and LAN (name them anthony-DMZ and anthony-LAN. Once this is
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/26a781c6-527a-4b2d-b3c7-5f639ec8c057)
 
 
-**Setting up IP addresses: **
+**Setting up IP addresses:**
 To do this run these commands
 
 _Configure_
@@ -66,17 +66,20 @@ Next run _set system name-server 10.0.17.2 _(this sets up the dns server)
 
 Commit and save after running these two commands. Then exit afterwards
 
-**Configure fw01 for NAT and DNS Forwarding. **
+**Configure fw01 for NAT and DNS Forwarding.**
 
 Go back to fw01 and run these commands (run configure before and commit and save after)
 
-_Set nat source rule 10 description “NAT FROM DMZ to WAN” _
+_Set nat source rule 10 description “NAT FROM DMZ to WAN”_
+
 _Set nat source rule 10 outbound-interface eth0_
+
 _Set nat source rule 10 source address 172.16.50.0/29_
+
 _Set nat source rule 10 translation address masquerade_
 
 
-Once you commit and save these configuration changes run the command_ show nat source rule 10_ and then this should pop up:
+Once you commit and save these configuration changes run the command _show nat source rule 10_ and then this should pop up:
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/7009502a-447a-4bbc-949a-afe805541117)
 
