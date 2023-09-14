@@ -5,9 +5,13 @@ Fw01 setup:
 To do this we need to run the following commands in this order
 
 Configure 
+
 Set system host-name fw1-anthony 
+
 Commit
+
 Save 
+
 exit (run this command until you see the login prompt again) 
 
 If this works you can run the command _hostname_ to see the hostname of the system. This should be the output
@@ -20,10 +24,15 @@ If this works you can run the command _hostname_ to see the hostname of the syst
 First check if there is any previous configuration on the system. Do this by running _show interfaces_.  
 
 Afterwards we have to add descriptions to the following interfaces so that we can identify which IP goes to what. This can be done by running the following commands:
-_Configure _
+
+_Configure_
+
 _set interfaces ethernet eth0 description SEC350-WAN_
+
 _commit_
+
 _save_
+
 _exit_
 
 Do the same for DMZ and LAN (name them anthony-DMZ and anthony-LAN. Once this is done run _show interfaces_ and this should be the output
