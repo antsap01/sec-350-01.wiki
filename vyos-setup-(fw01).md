@@ -50,7 +50,7 @@ _set interfaces ethernet eth0 address 10.0.17.118/24 (do the following for DMZ a
 
 _Commit_
 
-_Save _
+_Save_
 
 _Exit _
 
@@ -63,7 +63,7 @@ Now that this is done. We have to set up the Default gateway and the DNS server.
 
 To start this run the command _set protocols static route 0.0.0.0/0 next-hop 10.0.17.2_ (this is the default gateway) 
 
-Next run _set system name-server 10.0.17.2 _(this sets up the dns server) 
+Next run _set system name-server 10.0.17.2_(this sets up the dns server) 
 
 Commit and save after running these two commands. Then exit afterwards
 
