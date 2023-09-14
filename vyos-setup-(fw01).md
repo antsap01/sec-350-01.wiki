@@ -19,7 +19,7 @@ If this works you can run the command _hostname_ to see the hostname of the syst
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/2a6fc5e2-b2e8-4377-82b5-f287fa2f16b8)
 
 
-**Setting up Interface descriptions:**
+## **Setting up Interface descriptions:**
 
 First check if there is any previous configuration on the system. Do this by running _show interfaces_.  
 
@@ -40,7 +40,8 @@ Do the same for DMZ and LAN (name them anthony-DMZ and anthony-LAN. Once this is
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/26a781c6-527a-4b2d-b3c7-5f639ec8c057)
 
 
-**Setting up IP addresses:**
+## **Setting up IP addresses:**
+
 To do this run these commands
 
 _Configure_
@@ -66,7 +67,7 @@ Next run _set system name-server 10.0.17.2 _(this sets up the dns server)
 
 Commit and save after running these two commands. Then exit afterwards
 
-**Configure fw01 for NAT and DNS Forwarding.**
+## **Configure fw01 for NAT and DNS Forwarding.**
 
 Go back to fw01 and run these commands (run configure before and commit and save after)
 
