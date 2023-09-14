@@ -44,9 +44,13 @@ Do the same for DMZ and LAN (name them anthony-DMZ and anthony-LAN. Once this is
 To do this run these commands
 
 _Configure_
-_set interfaces ethernet eth0 address 10.0.17.118/24 (do the following for DMZ and LAN as well) _
+
+_set interfaces ethernet eth0 address 10.0.17.118/24 (do the following for DMZ and LAN as well)_
+
 _Commit_
+
 _Save _
+
 _Exit _
 
 To check if this worked run the _show interfaces_ command. Output should look like this: 
