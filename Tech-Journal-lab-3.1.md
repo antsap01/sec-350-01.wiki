@@ -78,11 +78,42 @@ _set protocols rip network 172.16.50.0/29_
 
 next do something similar on fw-mgmt
 
-set protocols rip interface eth0
+_set protocols rip interface eth0_
 
-set protocols rip network '172.16.200.0/28'
+_set protocols rip network '172.16.200.0/28'_
 
 once this is done you should be able to ping on mgmt02
+
+## **setting up wazuh**
+
+**Setting up hostname and making a newuser**
+
+to make a new user run these commands 
+
+_sudo adduser anthony_
+
+_sudo usermod -aG sudo anthony_
+
+This will create a new user that has sudo privileges 
+
+to change host name run the command _sudo hostnamectl set-hostname wazuh-anthony_
+
+
+next we have to configure the network on our wazuh box and we do this by going into the 00-installer-config.yaml file (located in /etc/netplan) and making the following changes:
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/a1537936-2afd-478e-b147-f7e55b5d0ede)
+
+**## Removing old log configurations**
+
+On fw01 run this command 
+
+_delete system syslog host 172.16.50.5 facility authpriv level info_
+
+on web01 run this command in side the /etc/rsyslog.d directory
+
+_sudo rm sec350.conf_
+
+
 
 
 
