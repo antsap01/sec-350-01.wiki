@@ -47,3 +47,11 @@ type this into the prompt:
 
 select ok and then apply. logout and log into to your new account to change these configurations. 
 
+## **Setting up MGMT02** 
+
+Go into server manager and select local servers, after this click on Computer name to change the hostname 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/e570b4a7-e627-4925-8bae-214aab1b88db)
+
+
+
