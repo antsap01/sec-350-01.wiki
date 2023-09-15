@@ -1,4 +1,4 @@
-## **Configure wks01** **(host name and IP address) **
+## **Configure wks01** **(host name and IP address)**
 
 Changing the host name of wks01
 
@@ -52,6 +52,17 @@ select ok and then apply. logout and log into to your new account to change thes
 Go into server manager and select local servers, after this click on Computer name to change the hostname 
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/e570b4a7-e627-4925-8bae-214aab1b88db)
+
+After this, your computer will restart and now you can set up network configurations on mgmt02. To do this go back to the server manager go into the local server and click on Assigned by DHCP in the ethernet0 tab. Then go into ipv4 properties and make the following changes. 
+
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/89a5bd57-905f-4798-95f1-2548b82a608c)
+
+
+
+
+
+
 
 
 
