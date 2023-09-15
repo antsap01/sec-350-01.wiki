@@ -58,9 +58,31 @@ After this, your computer will restart and now you can set up network configurat
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/89a5bd57-905f-4798-95f1-2548b82a608c)
 
+once this is done you should get internet connection
 
+go back to fw01 and create a rule similar to the DMZ to WAN rule for mgmt so that mgmt can reach the WAN. (address to use 172.16.200.0/28)
 
+**making a new administrative user and password change on mgmt02**
 
+Make a user the same way as in the wks01 user and add your new user to the administrator group 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/826f0d9e-a6b0-4204-9c5d-f8dd94abcd6d)
+
+## **Setting up RIP on fw01 and fw-mgmt**
+
+To do this start by running these commands on fw01 (config,commit,save)
+
+_set protocols rip interface eth2_
+
+_set protocols rip network 172.16.50.0/29_
+
+next do something similar on fw-mgmt
+
+set protocols rip interface eth0
+
+set protocols rip network '172.16.200.0/28'
+
+once this is done you should be able to ping on mgmt02
 
 
 
