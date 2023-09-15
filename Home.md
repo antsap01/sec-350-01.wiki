@@ -1,5 +1,5 @@
 | Tech Journal link|
-|-----|------------|------------|
+|-----|
 |[fw01 setup](https://github.com/antsap01/sec-350-01/wiki/vyos-setup-(fw01))|
 |[syslog config for server and client ](https://github.com/antsap01/sec-350-01/wiki/syslog-server-and-clinet-creation)|
 |[link to lab01 tech journal ](https://docs.google.com/document/d/1YBWlkZ8aHTj1DfuPPTcGtP48JOHvD1-W6VXn029wRNc/edit?usp=sharing)|
