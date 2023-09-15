@@ -1,4 +1,4 @@
-| Tech Journal link| IP address  | Description|
+| Tech Journal link|
 |-----|------------|------------|
 |[fw01 setup](https://github.com/antsap01/sec-350-01/wiki/vyos-setup-(fw01))|
 |[syslog config for server and client ](https://github.com/antsap01/sec-350-01/wiki/syslog-server-and-clinet-creation)|
