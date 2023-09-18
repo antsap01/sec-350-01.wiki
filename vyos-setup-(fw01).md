@@ -93,6 +93,7 @@ _Set service dns forwarding listen-address 172.16.50.2_
 
 _Set service dns forwarding allow-from 172.16.50.0/29_
 
-_Set service dns forwarding system _
+_Set service dns forwarding system_
+
 
 
