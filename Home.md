@@ -7,5 +7,6 @@
 |[lab 2.2 tech journal](https://github.com/antsap01/sec-350-01/wiki/lab-2.2-tech-journal-(syslog-organiztion-on-log01))|
 |[ firewall configs](https://github.com/antsap01/sec-350-01/wiki/fw01-and-fw%E2%80%90mgmt-configs)|
 |[lab 3.1 tech journal](https://github.com/antsap01/sec-350-01/wiki/Tech-Journal-lab-3.1)|
+|[3.2 lab tech journal](https://github.com/antsap01/sec-350-01/wiki/3.2-lab-sec%E2%80%90350)|
 
  
