@@ -9,4 +9,5 @@
 |[lab 3.1 tech journal](https://github.com/antsap01/sec-350-01/wiki/Tech-Journal-lab-3.1)|
 |[3.2 lab tech journal](https://github.com/antsap01/sec-350-01/wiki/3.2-lab-sec%E2%80%90350)|
 |[4.1 lab ](https://github.com/antsap01/sec-350-01/wiki/4.1-lab-tech-journal-(firewall-rules))|
+|[Lab 5.1 (mod_security and php)](https://github.com/antsap01/sec-350-01/wiki/Lab-5.1)|
  
