@@ -45,3 +45,15 @@ Once this is installed make a config file named osquer.conf with the /etc/osquer
         `"ossec-rootkit": "/opt/osquery/share/osquery/packs/ossec-rootkit.conf"`
     `}`
 `}`
+
+once this config file is made run these two commands: 
+
+_sudo systemctl enable osqueryd_
+
+_sudo systemctl start osqueryd_
+
+after this is done make sure to see if there is a config file called ossec.conf that contains a variable that looks like <wodle name="osquery"/>
+
+you can check by running the commands _sudo cat /var/ossec/etc/ossec.conf |less_ the output should look like this
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/7856560d-10c4-4f53-85d7-1bb1cdbf1331)
