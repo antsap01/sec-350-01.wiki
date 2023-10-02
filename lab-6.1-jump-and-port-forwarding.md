@@ -20,3 +20,9 @@ _set nat destination rule 10 translation port 80_
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/168887d4-7a26-4069-a97a-c5278ffb28d4)
 
+## **setting up jump01**
+
+wire the box to the DMZ network, IP address 172.16.50.4/29, hostname jump-anthony
+
+To change the IP address of jump01 go into the 00-installer-config.yaml file that is located in the /etc/netplan directory path and make the following changes. 
+
