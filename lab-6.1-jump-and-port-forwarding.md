@@ -52,7 +52,7 @@ To start you have to create a RSA key pair and to do this run the command _ssh-k
 
 don't use a passphrase for this case and you can check if this worked by seeing if any keys appeared in your .ssh directory 
 
-![Uploading image.png…]()
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/0a047a19-a2b9-4489-9e95-ed23e148e068)
 
 
 
