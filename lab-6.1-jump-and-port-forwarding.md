@@ -46,6 +46,14 @@ the new rule should look like this:
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/d0693a00-cdc4-44ac-bcde-89ba23df244f)
 
+## **Creating a Passwordless user**
+
+To start you have to create a RSA key pair and to do this run the command _ssh-keygen -t rsa -C "jump user login"_
+
+don't use a passphrase for this case and you can check if this worked by seeing if any keys appeared in your .ssh directory 
+
+![Uploading image.png…]()
+
 
 
 
