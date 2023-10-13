@@ -54,6 +54,32 @@ don't use a passphrase for this case and you can check if this worked by seeing 
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/0a047a19-a2b9-4489-9e95-ed23e148e068)
 
+Once this is created copy the pub key over into 
+
+the pub key should be located inside the .ssh/authorized keys directory 
+
+now that this is done we can move this key into the passwordless user (create a user named Anthony-jump)
+
+to do this run these commands: 
+
+_sudo cp authorized_keys /home/anthony-jump/.ssh/_
+
+_sudo chmod 700 /home/anthony-jump/.ssh_
+
+_sudo chmod 600 /home/anthony-jump/.ssh/authorized_keys_
+
+_sudo chown -R anthony-jump:anthony-jump /home/anthony-jump/.ssh
+
+once this is done go back into the firewall and make changes to the WAN-to-DMZ rule to allow connections from WAN to ssh into the DMZ (jump)
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/3ceb5d9c-f169-42ea-b675-2c2b48e3df8e)
+
+next, create a NAT rule that allows for port forwarding on tcp/22 to redirect ssh traffic to the jump box
+
+the new NAT rule should look like this: 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/4a449972-a0cb-4923-9fb2-ebc2cb35e536)
+
 
 
 
