@@ -1,4 +1,4 @@
-**Mgmt01 setup **
+**Mgmt01 setup**
 
 **Creating a new sudo user account:**
  
