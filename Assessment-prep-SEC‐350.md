@@ -19,6 +19,14 @@ _sudo ufw enable_ and to check if this worked run the command _sudo ufw status_
 
 ## **Creating key pair on windows to use a passwordless login**
 
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/b1079ae0-d515-4dac-9928-f3680d2d6751)
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/89372586-0116-490d-a7f9-3e619d304416)
+
+once this is done run these commands: 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/ec8fff95-81d2-4b13-9f84-8cedd0c7448d)
+
 
 
 
