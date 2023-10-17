@@ -1,6 +1,6 @@
 **Mgmt01 setup **
 
-**Creating a new sudo user account: **
+**Creating a new sudo user account:**
  
 To start run the command _sudo addnewuser anthony_ and go through the prompts 
 
