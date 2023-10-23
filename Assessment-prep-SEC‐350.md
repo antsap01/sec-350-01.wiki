@@ -28,6 +28,6 @@ once this is done run these commands:
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/ec8fff95-81d2-4b13-9f84-8cedd0c7448d)
 
 
+## **DHCP setup**
 
-
-
+https://www.howtoforge.com/how-to-install-and-configure-dhcp-server-on-ubuntu-20-04/ 
