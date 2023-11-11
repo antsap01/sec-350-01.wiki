@@ -42,6 +42,35 @@ Once these firewall rule are in place on edge01 go onto traveler and download wi
 
 Once this is created go back to the wireguard config file and create a new conf file labeled wg0-client
 
+Add these contents into the new client file that has been created on traveler 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/8d52d602-57e8-4f3a-93f6-f2427789e8c6)
+
+the public key used in this file is the one that was created on jump. This will allow the VPN to tunnel into jump so it can reach mgmt02 
+
+After this is done go back into the wg0.conf file that was created on jump and add these following lines
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/a48ebda3-58b8-4b7d-a639-32a220ed14d9)
+
+This public key is the one that was created on traveler. Should find on the top of the client config file 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/a598fd9f-298c-49e3-9666-bb224bbfb811)
+
+After this is done activate the connection on traveler. 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/57cdaecc-97b0-478d-b20e-0ff71efefd64)
+
+if this works you should be able to RDP into mgmt02 on traveler using the MGMT02 IP address (172.16.200.11) 
+
+
+References: 
+
+https://serverfault.com/questions/1075973/wireguard-how-to-only-tunnel-some-of-the-traffic
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-wireguard-on-ubuntu-20-04
+
+https://serversideup.net/how-to-configure-a-wireguard-windows-10-vpn-client/
+
 
 
 
