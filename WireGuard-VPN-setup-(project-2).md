@@ -38,7 +38,7 @@ after this create a firewall rule on the WAN-to-DMZ firewall that looks like thi
 
 Once these firewall rule are in place on edge01 go onto traveler and download wireguard. Once installed create a empty tunnel. You should get a private and public key
 
-![image](https://github.com/antsap01/sec-350-01/assets/113813026/289aaacc-5cb1-4b34-9932-da5f61edcee8)
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/38e239cf-74b2-4811-9910-a1c1b36e0160)
 
 Once this is created go back to the wireguard config file and create a new conf file labeled wg0-client
 
