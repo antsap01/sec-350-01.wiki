@@ -42,6 +42,8 @@ Once these firewall rule are in place on edge01 go onto traveler and download wi
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/289aaacc-5cb1-4b34-9932-da5f61edcee8)
 
+Once this is created go back to the wireguard config file and create a new conf file labeled wg0-client
+
 
 
 
