@@ -18,15 +18,13 @@ Once this is done you have to create the wireguard config file (wg0.conf) which 
 
 Create a conf file that looks like this 
 
-![image](https://github.com/antsap01/sec-350-01/assets/113813026/691f2d59-e0b0-4a1e-aef9-d2ce1a445bd9)
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/1df447a2-464b-4fc6-8907-1043c0710070)
+
 
 Once this is done go to the /etc/sysctl.conf file and uncomment this line and save
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/2446032c-abec-430b-a985-3ae75b6a1512)
 
-After this is done go back into the wg0.conf file and add this to the file 
-
-![image](https://github.com/antsap01/sec-350-01/assets/113813026/a4c25658-b3c5-4847-85b9-a6fa1d8310b5)
 
 After this launch up wg0 and make sure it is working. If it is go into vyos and create some firewall rules 
 
