@@ -1,4 +1,4 @@
-## **Installing wireguard on Jump**
+## **Setting up wireguard**
 
 To start run these two commands:
 
