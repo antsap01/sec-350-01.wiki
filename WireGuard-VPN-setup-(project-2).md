@@ -50,7 +50,8 @@ the public key used in this file is the one that was created on jump. This will 
 
 After this is done go back into the wg0.conf file that was created on jump and add these following lines
 
-![image](https://github.com/antsap01/sec-350-01/assets/113813026/a48ebda3-58b8-4b7d-a639-32a220ed14d9)
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/f85036c1-0b04-495a-ab60-b6f437a13147)
+
 
 This public key is the one that was created on traveler. Should find on the top of the client config file 
 
