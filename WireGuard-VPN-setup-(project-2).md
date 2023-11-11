@@ -18,7 +18,7 @@ Once this is done you have to create the wireguard config file (wg0.conf) which 
 
 Create a conf file that looks like this 
 
-![image](https://github.com/antsap01/sec-350-01/assets/113813026/1df447a2-464b-4fc6-8907-1043c0710070)
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/1c071c46-a44d-42cc-a5d5-5c83c7761785)
 
 
 Once this is done go to the /etc/sysctl.conf file and uncomment this line and save
