@@ -67,6 +67,11 @@ Click domain and type in the name of the domain name that was created on mgmt02.
 
 Click OK and type in your domain user credentials. 
 
+## **Installing Wazuh on mgmt02 and wks01**
+
+Before we install go create a windows group so that you can keep the windows boxes separate from the other boxes that are already on wazuh
+
+Like before with Linux go create a new agent for windows and once this is done you should get a command that looks like this 
 
 
 
