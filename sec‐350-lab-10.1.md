@@ -8,11 +8,67 @@ once this is installed go to the flag on top of the screen and click promote to 
 
 After this is done create a new domain user. Do this by going to Active Directory Users and Computers and go to your domain that you created and right click on it. Go down to new and click on "user" 
 
-once you created a new user, right click on it and select Add to a group 
-
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/36c97d0b-87fd-4d51-8b10-e5247f3e7f70)
 
+
+once you created a new user, right click on it and select add to a group. Add your user to the Domain Admins group 
+
 ## **setting up firewall rules on fw-mgmt**
+
+On fw-mgmt you have to great two groups which will be named PORT-TCP and PORT-UDP. To create these groups run these series of commands 
+
+set firewall group port-group PORT-TCP port 135
+
+set firewall group port-group PORT-TCP port 464
+
+set firewall group port-group PORT-TCP port 49152-65535
+
+set firewall group port-group PORT-TCP port 389
+
+set firewall group port-group PORT-TCP port 636
+
+set firewall group port-group PORT-TCP port 3268
+
+set firewall group port-group PORT-TCP port 3269
+
+set firewall group port-group PORT-TCP port 53
+
+set firewall group port-group PORT-TCP port 88
+
+set firewall group port-group PORT-TCP port 445
+
+set firewall group port-group PORT-UDP port 123
+
+set firewall group port-group PORT-UDP port 464
+
+set firewall group port-group PORT-UDP port 389
+
+set firewall group port-group PORT-UDP port 53
+
+set firewall group port-group PORT-UDP port 88
+
+Once these are made create two firewall rules that look like this: 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/e5c169dd-c32c-456d-8f22-42bcd6453413)
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/c0bb1c1c-a320-4800-9514-cee08e063f26)
+
+Once this is made go onto wks01 on join it to the domain that was created on mgmt02 
+
+## **Joining wks01 to the domain**
+
+before you join wks01 to the domain make sure you change the DNS settings to point to 172.16.200.11 rather than the LAN interface (172.16.150.2) 
+
+After this is done on wks01, go to files and right click on "This PC" and select properties and then go to Change Settings. 
+
+Click domain and type in the name of the domain name that was created on mgmt02. 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/3b4e70d9-c49e-4e05-b035-dda3adac8cee)
+
+Click OK and type in your domain user credentials. 
+
+
+
 
 
 
