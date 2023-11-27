@@ -75,3 +75,8 @@ Like before with Linux go create a new agent for windows and once this is done y
 
 `Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows' `
 
+Run this into powershell and run the command (on an elevated shell) _NET START Wazuh_
+
+After this is done we need to install this onto mgmt02. 
+
+What I did to do this was I first installed WinScp and moved the Wazuh install command onto mgmt01. Once this was done I ssh into mgmt01 from mgmt02 and cat the wazuh install command file. After I was able to copy and paste the wazuh install command into a new text file onto mgmt02 which then I was able to install and run wazuh the same way I did on windows
