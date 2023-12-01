@@ -8,3 +8,15 @@ on the edge firewall make a temporary rule in the DMZ-to-WAN firewall to allow z
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/e50ea135-4c73-4ae8-ae9a-2fb78d614f42)
 
+After this is done make one other change to the edge firewall. this change is creating a firewall on the DMZ-to-WAN firewall to allow port 123 UDP for all DMZ interfaces.
+
+The firewall rule will look like this. 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/47fa3493-0722-439a-88af-859cbc6cf1be)
+
+Once these are set, install ntp using the command _apt install -y ntp_
+
+start and enable ntp and make sure it is active. 
+
+
+
