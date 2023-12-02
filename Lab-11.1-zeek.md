@@ -18,5 +18,14 @@ Once these are set, install ntp using the command _apt install -y ntp_
 
 start and enable ntp and make sure it is active. 
 
+Once this is done, go onto zeek and run these commands to install zeek: 
+
+_echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_22.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list_
+
+_curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_22.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null_
+
+_sudo apt update_
+
+_sudo apt install zeek-6.0_
 
 
