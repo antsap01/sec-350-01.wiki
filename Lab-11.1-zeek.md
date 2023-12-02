@@ -28,4 +28,10 @@ _sudo apt update_
 
 _sudo apt install zeek-6.0_
 
+after this is done and running, go into the /opt/zeek/etc/node.cfg file and make the following changes to the file: (note, copy the original config and rename it to node.orig) 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/7f05ee6d-3d39-4516-b033-3b0d547fc3ac)
+
+
+
 
