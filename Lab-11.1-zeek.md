@@ -32,6 +32,13 @@ after this is done and running, go into the /opt/zeek/etc/node.cfg file and make
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/7f05ee6d-3d39-4516-b033-3b0d547fc3ac)
 
+Go into the /opt/zeek/share/zeek/sites and make a change to the local.zeek file. Add the following line: 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/0b3529cc-406c-4927-bd6a-1bfdd7ac160b)
+
+Next go into the /opt/zeek/etc and change the LogRotationInterval time to 86000 in the zeekctl.cfg
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/b3cf199e-94af-4843-99e3-d8cafc65f263)
 
 
 
