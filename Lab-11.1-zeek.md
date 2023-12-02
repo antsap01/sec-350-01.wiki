@@ -40,7 +40,10 @@ Next go into the /opt/zeek/etc and change the LogRotationInterval time to 86400 
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/b3cf199e-94af-4843-99e3-d8cafc65f263)
 
+After this is done elevate your user to root and make a change to the /root/.profile file. Add this line: 
 
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/73cae203-6097-4f54-8314-792836c75afb)
 
+after this you can check if the 
 
 
