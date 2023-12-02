@@ -50,5 +50,6 @@ after this you can check if this line is in the new root directory run these ser
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/33a42ae1-29ee-4232-b030-461068a001f5)
 
 
+Updated Firewall configs: 
 
-
+https://github.com/antsap01/sec-350-01/wiki/edge01-firewall-configs
