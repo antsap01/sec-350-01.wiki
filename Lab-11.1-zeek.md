@@ -45,6 +45,10 @@ After this is done elevate your user to root and make a change to the /root/.pro
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/73cae203-6097-4f54-8314-792836c75afb)
 
-after this you can check if the 
+after this you can check if this line is in the new root directory run these series of commands: 
+
+![image](https://github.com/antsap01/sec-350-01/assets/113813026/33a42ae1-29ee-4232-b030-461068a001f5)
+
+
 
 
