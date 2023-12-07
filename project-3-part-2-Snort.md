@@ -17,3 +17,8 @@ These rules will look like this:
 __**note:**__ if this isn't working go into jump and run the command _sudo ufw 21/tcp_
 
 ## **Installing Snort onto Zeek**
+
+run the commnand _sudo apt install -y snort_
+
+set the HOME_NET to 172.16.50.0/29 and the interface to ens160
+
