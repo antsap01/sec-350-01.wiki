@@ -22,3 +22,6 @@ run the commnand _sudo apt install -y snort_
 
 set the HOME_NET to 172.16.50.0/29 and the interface to ens160
 
+if you miss the HOME_NET prompt you can make this change also in the snort.conf file which is located in /etc/snort
+
+
