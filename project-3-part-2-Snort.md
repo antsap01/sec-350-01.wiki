@@ -14,6 +14,6 @@ These rules will look like this:
 
 ![image](https://github.com/antsap01/sec-350-01/assets/113813026/caaa3531-7bd0-4410-9d29-9ed74422a618)
 
-/# if this isn't working go into jump and run the command _sudo ufw 21/tcp_
+#/ if this isn't working go into jump and run the command _sudo ufw 21/tcp_
 
 ## **Installing Snort onto Zeek**
